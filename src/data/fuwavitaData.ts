@@ -439,7 +439,7 @@ export const aboutPageData = {
       role: "Founder & Executive Director",
       bio: "A Deaf Tanzanian social entrepreneur, disability-rights advocate, and Mandela Washington Fellow who founded FUWAVITA in 2008 to create pathways to economic self-reliance and public leadership for Deaf women and women with disabilities.",
       image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=85&w=800",
+        "images/ceo.jpeg",
     },
     teamMembers: [
       {
